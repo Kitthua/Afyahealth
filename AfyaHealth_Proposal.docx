@@ -1,0 +1,152 @@
+AI-POWERED HEALTHCARE CHATBOT & PAYMENT SYSTEM
+SCHOOL OF PURE AND APPLIED SCIENCES
+BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY
+CONDUCTED BY:
+CT100/G/15934/22 SHADRACK KITHUA NGUGI
+CT100/G/17587/22 MAUREEN MWANGI
+CT100/G/15912/22 NJUGUNA PETER
+CT100/G/14089/21 ALFRICK ACHOKI
+CT100/G/15975/22 NAHASHON KIMUTAI
+THIS PROJECT WAS PRESENTED IN PARTIAL FULFILLMENT OF KIRINYAGA UNIVERSITY’S REQUIREMENTS FOR THE AWARD OF DEGREE OF BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY
+SUPERVISED BY: DR. JOTHAM WASIKE
+
+DECLARATION
+We, SHADRACK KITHUA, MAUREEN MWANGI, NJUGUNA PETER, ALFRICK ACHOKI, NAHASHON KIMUTAI, hereby declare that this project is our original work, completed without unauthorized assistance or duplication. We take full responsibility for the correctness of the information. Everything presented here was done under the supervision of Dr. Jotham Wasike.
+SIGNATURE…………………….. DATE………………………..
+SUPERVISOR: DR. JOTHAM WASIKE
+SIGNATURE…………………….. DATE………………………..
+
+ACKNOWLEDGEMENT
+We wish to express our profound appreciation to our supervisor, Dr. Jotham Wasike, for his indispensable guidance, expertise, and support throughout this project. We also thank our parents for their encouragement, the Almighty God for strength and wisdom, and our course mates for their collaboration and support.
+
+ABSTRACT
+This project developed a next-generation healthcare chatbot platform, AfyaHealth, incorporating artificial intelligence and natural language processing (NLP) to enhance patient experience. The system addresses weaknesses in existing healthcare and e-commerce platforms, such as inefficient symptom intake, cumbersome payment procedures, and accessibility limitations.
+By integrating AI-powered chat and M-Pesa payments, AfyaHealth offers intuitive, hands-free symptom checking and secure, streamlined payment for consultations. The platform uses a modern technology stack: React frontend, Node.js/Express backend, OpenAI for AI responses (with fallback), Firebase for file uploads, and Safaricom Daraja for payments.
+The system provides real-time guidance, file upload for supporting documents, and a simplified payment process. Strong security measures protect user information. Literature review highlights gaps in current systems, such as low adoption of conversational AI and inefficient payment flows. AfyaHealth bridges these gaps, prioritizing ease of use, accessibility, and security.
+
+Table of Contents
+DECLARATION
+ACKNOWLEDGEMENT
+ABSTRACT
+ABBREVIATIONS
+Chapter 1: Introduction
+1.1 Background
+1.2 Current/Existing System
+1.3 Problem Statement
+1.4 Proposed System
+1.5 Purpose of the Study
+1.6 Objectives
+1.7 Justification
+1.8 Scope
+1.9 Limitations
+1.10 Significance of the Study
+Chapter 2: Literature Review
+2.1 Existing Systems
+2.2 Gaps in Literature
+Chapter 3: Methodology
+3.1 Introduction
+3.2 Development Methodology
+3.3 Justification of Methodology
+3.4 Data Collection
+3.5 Data Analysis
+3.6 Chapter Conclusion
+APPENDICES
+
+ABBREVIATIONS
+AI – Artificial Intelligence
+NLP – Natural Language Processing
+JWT – JSON Web Token
+GCP – Google Cloud Platform
+API – Application Programming Interface
+MPESA – Mobile Payment Service by Safaricom
+
+Chapter 1: Introduction
+1.1 Background
+Healthcare delivery is rapidly evolving, with digital platforms enabling remote consultations and triage. Major platforms use AI for recommendations and chatbots, but most rely on text-based input, limiting accessibility for users with disabilities or low literacy. Payment integration is often complex, deterring users from completing transactions. There is a growing demand for systems that provide easy symptom intake, secure file uploads, and seamless payment options.
+1.2 Current/Existing System
+Most healthcare and e-commerce platforms use manual text-based forms for symptom intake and payment. AI-driven chatbots exist, but integration with local payment systems (like M-Pesa) and file uploads is limited. Payment processes are often lengthy, leading to user frustration and drop-off. Security and accessibility remain concerns.
+1.3 Problem Statement
+Existing platforms lack intuitive, accessible symptom intake and payment flows. Text-based forms are inefficient, and payment procedures are complicated. There is limited support for conversational AI, file uploads, and local payment integration. These gaps reduce user satisfaction and accessibility, especially for those with disabilities or limited digital literacy.
+1.4 Proposed System
+AfyaHealth is an AI-powered healthcare chatbot platform that uses NLP for symptom checking, allows file uploads, and integrates secure M-Pesa payments. Users interact via chat, upload supporting documents, and pay for consultations easily. The system uses OpenAI for AI responses (with fallback), Firebase for file storage, and Daraja for payments.
+1.5 Purpose of the Study
+To develop an AI-powered healthcare chatbot system that integrates NLP-based symptom checking, secure file uploads, and M-Pesa payments to improve user experience, accessibility, and transaction efficiency.
+1.6 Objectives
+General Objective:
+Develop an AI-powered healthcare chatbot platform with NLP-based symptom checking, file upload, and streamlined, secure payment systems.
+Specific Objectives:
+1. Integrate NLP for hands-free, conversational symptom intake.
+2. Enable secure file uploads for supporting documents.
+3. Integrate M-Pesa payments for seamless transactions.
+4. Enhance user experience with AI-powered guidance and robust fallback.
+5. Ensure security and confidentiality of user data.
+1.7 Justification
+The demand for user-friendly, accessible healthcare platforms necessitates this system. AfyaHealth addresses limitations in existing platforms by providing hands-free symptom intake, secure file uploads, and local payment integration, improving accessibility and satisfaction.
+1.8 Scope
+The project focuses on developing a prototype healthcare chatbot platform supporting NLP-based symptom intake, file uploads, and M-Pesa payments. Evaluation covers AI response accuracy, payment security, and user experience. Large-scale deployment and advanced clinical features are out of scope.
+1.9 Limitations
+- Limited by time and resources, affecting scale.
+- NLP accuracy may vary with language and accent.
+- Payment security and compliance testing is limited.
+- User feedback is restricted to a small sample.
+1.10 Significance of the Study
+This study advances accessible healthcare platforms by integrating AI and NLP. Voice-based symptom intake and secure payments improve convenience, especially for users needing hands-free interaction. The findings provide insights for future innovations in digital health.
+
+Chapter 2: Literature Review
+2.1 Existing Systems
+- Amazon, eBay, Alibaba, Walmart, Shopify, Etsy:
+  These platforms use AI for recommendations and secure payments but rely on text-based search and forms. Voice search and conversational AI are underdeveloped. Payment integration is often complex, and accessibility features are limited.
+2.2 Gaps in Literature
+- Limited adoption of voice-activated, conversational AI in healthcare and e-commerce.
+- Complicated payment processes with little local integration.
+- Lack of user-centered design for accessibility and ease of use.
+
+Chapter 3: Methodology
+3.1 Introduction
+This chapter outlines the methodology for developing AfyaHealth, including the development approach, data collection, and analysis.
+3.2 Development Methodology
+Agile (Scrum) was adopted for its iterative, flexible approach.
+- Iterative Development: Sprints for incremental feature delivery.
+- Continuous Feedback: Regular stakeholder reviews.
+- Cross-functional Teams: Collaboration among developers, designers, and analysts.
+Comparison Table:
+| Methodology | Flexibility | Customer Feedback | Time-Boxed Iteration | Risk Management |
+|-------------|-------------|-------------------|----------------------|-----------------|
+| Agile       | High        | High              | Yes                  | Excellent       |
+| Waterfall   | Low         | Low               | No                   | Poor            |
+| Kanban      | Moderate    | Moderate          | No                   | Good            |
+3.3 Justification of Methodology
+Agile allows adaptability, frequent reviews, and incremental releases, ensuring the system meets real-world needs.
+3.4 Data Collection
+Quantitative:
+- Surveys of users for feedback on symptom intake and payment flows.
+- Web analytics for usage and conversion rates.
+Qualitative:
+- Interviews with stakeholders and users.
+- Focus groups for prototype feedback.
+3.5 Data Analysis
+Quantitative:
+- Graphs showing adoption rates, payment completion, and user satisfaction.
+Qualitative:
+- Thematic analysis of feedback to identify common needs and concerns.
+3.6 Chapter Conclusion
+The methodology ensured a user-centered, adaptive, and data-driven development process, contributing to a more efficient and accessible healthcare chatbot system.
+
+APPENDICES
+APPENDIX A: PROJECT BUDGET
+| Resource           | Quantity | Amount (KSH) | Specification/Usage                |
+|--------------------|----------|--------------|------------------------------------|
+| Laptop             | 1        | 35,000       | 4GB RAM, 2.5 GHz, coding/docs      |
+| Memory card/Flash  | 1        | 1,000        | 64GB, backup of files              |
+| Printing service   | -        | 500          | Black and white, documentation     |
+| Total              |          | 36,500       |                                    |
+APPENDIX B: SYSTEM OVERVIEW
+- Frontend: React chat UI, file upload component.
+- Backend: Node.js/Express API, OpenAI integration, fallback logic, Firebase storage, Daraja payment endpoints.
+- Security: JWT authentication, environment-based secrets, file validation.
+- Deployment: Node backend, React frontend, Firebase storage, M-Pesa integration.
+APPENDIX C: KEY REFERENCES
+- Laudon, K. C., & Traver, C. G. (2021). E-commerce 2021: Business, technology, and society.
+- Yang, Z., & Shen, X. (2022). Voice-activated e-commerce: The role of NLP in transforming online shopping.
+- Pressman, R. S. (2023). Software engineering: A practitioner’s approach.
+- Statista. (2021). Global e-commerce market value 2019-2023.

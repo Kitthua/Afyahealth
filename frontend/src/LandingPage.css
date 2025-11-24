@@ -1,0 +1,5 @@
+body { font-family: sans-serif; background: #f3f4f6; margin: 0; }
+.container { max-width: 600px; margin: 60px auto; background: #fff; border-radius: 16px; box-shadow: 0 2px 16px #0001; padding: 40px; }
+h1 { color: #4f46e5; }
+.cta { margin-top: 32px; }
+.cta a { background: #ef4444; color: #fff; padding: 12px 32px; border-radius: 8px; text-decoration: none; font-weight: bold; }
